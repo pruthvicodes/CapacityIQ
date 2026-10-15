@@ -24,6 +24,9 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
+# Local docs / report materials (kept out of the repo)
+docs/
+
 # OS files
 .DS_Store
 Thumbs.db
