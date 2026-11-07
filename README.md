@@ -123,7 +123,8 @@ Everything except Module 6's LLM briefing works without a key (the briefing fall
 python src/forecasting/make_dataset.py
 python src/forecasting/model.py
 
-# Module 2: builds triage features (needs the raw Yale .RData placed in data/raw/)
+# Module 2: download the raw Yale ED dataset (~100 MB), then build triage features
+curl -L -o data/raw/yale_5v_cleandf.RData https://raw.githubusercontent.com/yaleemmlc/admissionprediction/master/Results/5v_cleandf.RData
 python src/admission/make_dataset.py
 python src/admission/model.py
 ```
