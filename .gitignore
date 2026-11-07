@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *.pyo
+.pytest_cache/
 
 # Virtual environments
 venv/
@@ -23,6 +24,11 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Trained models (regenerate with: python src/admission/model.py)
+models/*.joblib
+models/*.pkl
+models/*.json
 
 # Local docs / report materials (kept out of the repo)
 docs/
