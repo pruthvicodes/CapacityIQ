@@ -178,10 +178,10 @@ Interactive docs are auto-generated at `/docs` when the API is running.
 
 Final-year project, Department of Artificial Intelligence & Data Science, Dr. D. Y. Patil Institute of Engineering, Management and Research, Akurdi, Pune.
 
-- Sneha Sanjay Wagh
-- Akash Dattu Goje
 - Prithviraj Shahaji Chavan
+- Sneha Sanjay Wagh
 - Priyanka Rajesh Bhangale
+- Akash Dattu Goje
 
 *Guidance:* Ms. Surbhi Pagar, Mrs. Mital Kadu.
 
