@@ -21,6 +21,7 @@ dependencies:
       - nbformat==5.11.1
       - python-dotenv==1.2.3
       - requests==2.34.2
+      - google-genai==2.31.0
       - pyreadr==0.5.7
       - pytest==9.1.1
       - ipykernel==7.3.0
