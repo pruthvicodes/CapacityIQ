@@ -6,6 +6,8 @@ CapacityIQ brings patient-arrival forecasting, admission prediction, bed and sta
 
 > Academic decision-support prototype. It supports human planners; it does not make clinical decisions. See the disclaimer below.
 
+> 👥 **Team project** — developed by a four-member final-year team at Dr. D. Y. Patil Institute of Engineering, Management and Research, Pune. Full credits in [Authors](#authors).
+
 ---
 
 ## What it does
